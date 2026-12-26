@@ -25,6 +25,10 @@ My roots are in .NET. Today I work across .NET, NestJS, React and Python on Azur
 
 Most of this code is private, so it isn't on my profile.
 
+## AI skills you can use
+
+[**ai-skills**](https://github.com/hak3442/ai-skills) is my pick of 11 open-source skills for AI coding agents, covering MCP servers, debugging, testing, code review, security and API design. They are written by Anthropic and other open-source authors, and packaged so you can install them together.
+
 ## Tech stack
 
 | Area | Tools |
